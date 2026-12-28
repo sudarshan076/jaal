@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Jaal",
+  "version": "1.0.0",
+  "description": "Warns you about phishing links before they open, and names the site before you type a password.",
+  "permissions": ["storage", "activeTab"],
+  "icons": { "48": "icon48.png", "128": "icon128.png" },
+  "action": { "default_popup": "popup.html", "default_title": "Check a link" },
+  "content_scripts": [{ "matches": ["http://*/*", "https://*/*"], "js": ["brands.js", "engine.js", "content.js"], "run_at": "document_start" }],
+  "browser_specific_settings": { "gecko": { "id": "jaal@extension.example", "strict_min_version": "121.0" } }
+}

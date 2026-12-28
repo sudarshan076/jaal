@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jaal</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04191b);--ink:light-dark(#062f33,#dff5f3);--soft:light-dark(#48686b,#9dbcba);--bad:light-dark(#c4161c,#ff8585)}
+*{box-sizing:border-box}body{width:360px;margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+header{background:#00a39b;color:#021d20;padding:14px 16px}h1{font-size:20px;margin:0}main{padding:14px 16px}
+label,summary{font-weight:600}input,textarea{width:100%;margin-top:4px;padding:9px;font:15px system-ui,sans-serif;color:inherit;background:transparent;border:2px solid var(--soft);border-radius:4px}
+textarea{height:180px}h2{font-size:18px;line-height:1.25;margin:14px 0 4px;overflow-wrap:anywhere}h2.danger,h2.careful{color:var(--bad)}p{margin:0 0 6px;color:var(--soft);overflow-wrap:anywhere}ul{margin:0 0 12px;padding-left:18px}li{margin-bottom:4px;overflow-wrap:anywhere}
+details{border-top:1px solid var(--soft);padding:10px 0}button{min-height:40px;margin-top:8px;padding:6px 12px;font:600 15px system-ui,sans-serif;color:inherit;background:transparent;border:2px solid;border-radius:4px;cursor:pointer}:focus-visible{outline:3px solid #ff4d4d;outline-offset:2px}
+</style>
+</head>
+<body>
+<header><h1>Jaal <span lang="ne">जाल</span></h1></header>
+<main>
+<label for="link">Link to check</label><input id="link" spellcheck="false" autocomplete="off">
+<div aria-live="polite"><h2 id="verdict"></h2><p id="site"></p><ul id="why"></ul></div>
+<details><summary>Names to watch for</summary><p>One “Name = domain” per line. Add your bank or college.</p><textarea id="brands" spellcheck="false" aria-label="Names to watch for"></textarea><button id="restore" type="button">Restore the original list</button></details>
+<details><summary>Sites you trust</summary><p id="count"></p><button id="forget" type="button">Forget them all</button></details>
+</main>
+<script src="brands.js"></script><script src="engine.js"></script><script src="popup.js"></script>
+</body>
+</html>
